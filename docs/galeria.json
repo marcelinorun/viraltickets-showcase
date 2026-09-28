@@ -1,0 +1,432 @@
+[
+  {
+    "id": "cliente-inicio",
+    "group": "cliente",
+    "title": "Início e descoberta",
+    "caption": "Atalhos para explorar eventos, acessar os ingressos e acompanhar o ranking.",
+    "kind": "phone",
+    "origin": "iPhone · demonstração · set/2026",
+    "image": "images/cliente-inicio.png",
+    "sha256": "c05b3b6d3619749e14788839e691f8d75514ea4f86a7ceb0d30fbc68c37a1897"
+  },
+  {
+    "id": "cliente-login",
+    "group": "cliente",
+    "title": "Acesso à conta",
+    "caption": "Entrada no aplicativo e caminho para recuperar ou criar uma conta.",
+    "kind": "phone",
+    "origin": "iPhone · demonstração · set/2026",
+    "image": "images/cliente-login.png",
+    "sha256": "72c285f18694ba71d5b7347c4525896ba0a747841abe35e522e33ebc842ccba6"
+  },
+  {
+    "id": "cliente-checkout",
+    "group": "cliente",
+    "title": "Compra dentro do app",
+    "caption": "Escolha de pagamento por Pix ou cartão. Esta captura mostra uma compra simulada, sem cobrança.",
+    "kind": "phone",
+    "origin": "iPhone · demonstração · set/2026",
+    "image": "images/cliente-checkout.png",
+    "sha256": "1e9d9e55cf1a8aea5d38acf26017b433870e9f2f4af1e22d3985b570a777da4e"
+  },
+  {
+    "id": "cliente-qr",
+    "group": "cliente",
+    "title": "Ingresso com QR Code",
+    "caption": "Apresentação do ingresso na entrada. O QR pode ficar salvo no aparelho; a validação da portaria depende da confirmação do servidor.",
+    "kind": "phone",
+    "origin": "iPhone · demonstração · set/2026",
+    "image": "images/cliente-qr.png",
+    "sha256": "c91956e929968a907cb6c59f2c72c0c357f358ef7a0ecd35caf053a0c57fd90b"
+  },
+  {
+    "id": "cliente-carteira",
+    "group": "cliente",
+    "title": "Carteira de ingressos",
+    "caption": "Detalhes do ingresso e ações de transferência e solicitação de reembolso, conforme as regras da compra.",
+    "kind": "phone",
+    "origin": "Interface Flutter · dados de teste · set/2026",
+    "image": "images/cliente-carteira.png",
+    "sha256": "b2b70f89710001143a9d092886a4ef93b48d3f13ab74d91f7f971017bc6f033a"
+  },
+  {
+    "id": "cliente-meet",
+    "group": "cliente",
+    "title": "Meet do evento",
+    "caption": "Área social vinculada ao evento, com perfis e preferências de conexão.",
+    "kind": "phone",
+    "origin": "Interface Flutter · dados de teste · set/2026",
+    "image": "images/cliente-meet.png",
+    "sha256": "c8442dfa096b80e09156cf3b8de086bd6c569fd99bcc0def24ae5b53416e40e7"
+  },
+  {
+    "id": "cliente-chat",
+    "group": "cliente",
+    "title": "Conversa no Meet",
+    "caption": "Interface de conversa entre participantes conectados. Os nomes e as mensagens são dados de teste.",
+    "kind": "phone",
+    "origin": "Interface Flutter · dados de teste · set/2026",
+    "image": "images/cliente-chat.png",
+    "sha256": "6e5a44eb39e8862361f96cd8685e5a851a238ef998ac7c44c5a6b46a13893c8e"
+  },
+  {
+    "id": "cliente-explorar",
+    "group": "cliente",
+    "title": "Pesquisa e mapa",
+    "caption": "Exploração de eventos com pesquisa, filtros e alternância entre lista e mapa.",
+    "kind": "phone",
+    "origin": "Android · registro da interface · ago/2026",
+    "image": "images/cliente-explorar.jpg",
+    "sha256": "572df865f854d6d08f3fcef41df734bdbd538871855be3a61a081cd3e4182ade"
+  },
+  {
+    "id": "cliente-evento",
+    "group": "cliente",
+    "title": "Página do evento",
+    "caption": "Informações, local e entrada no fluxo de escolha dos ingressos.",
+    "kind": "phone",
+    "origin": "Android · registro da interface · ago/2026",
+    "image": "images/cliente-evento.jpg",
+    "sha256": "f45c17acf5708756321b59ec118a3f19c3644318faf1c576baa167f8615401e0"
+  },
+  {
+    "id": "cliente-ranking",
+    "group": "cliente",
+    "title": "Ranking Viral",
+    "caption": "Área de pontos e classificação dentro da experiência do participante.",
+    "kind": "phone",
+    "origin": "Android · registro da interface · ago/2026",
+    "image": "images/cliente-ranking.jpg",
+    "sha256": "96c23beb0cec36bd15c29bd6a3a6eca3293fbba4ab04c2880424ec2024b44d2c"
+  },
+  {
+    "id": "app-produtor-inicio",
+    "group": "produtor-app",
+    "title": "Resumo do evento",
+    "caption": "Seleção de evento e acesso às áreas de acompanhamento do produtor.",
+    "kind": "phone",
+    "origin": "App Produtor · dados de teste · set/2026",
+    "image": "images/app-produtor-inicio.png",
+    "sha256": "b3d20e1241345d2d91727734629a161347c4aa45d807c13f8513114c91111ef0"
+  },
+  {
+    "id": "app-produtor-compras",
+    "group": "produtor-app",
+    "title": "Compras e filtros",
+    "caption": "Consulta de compras com filtros, totais e opções de relatório. Os valores desta tela são simulados.",
+    "kind": "phone",
+    "origin": "App Produtor · dados de teste · set/2026",
+    "image": "images/app-produtor-compras.png",
+    "sha256": "de10f5e2377ff23a9e69e5479956f034e5f1f19032a597e780dc3fade89f2afb"
+  },
+  {
+    "id": "app-produtor-financeiro",
+    "group": "produtor-app",
+    "title": "Visão financeira",
+    "caption": "Organização dos valores em recebimentos, saques e dados da conta.",
+    "kind": "phone",
+    "origin": "App Produtor · dados de teste · set/2026",
+    "image": "images/app-produtor-financeiro.png",
+    "sha256": "acd2bc427a57a0160de1c024a5728c658e8edfe315bbe31b70cfa5d1f92578c3"
+  },
+  {
+    "id": "app-produtor-recebimentos",
+    "group": "produtor-app",
+    "title": "Recebimentos e disponibilidade",
+    "caption": "Apresentação dos valores e de suas condições de disponibilidade, com explicações para o produtor.",
+    "kind": "phone",
+    "origin": "App Produtor · dados de teste · set/2026",
+    "image": "images/app-produtor-recebimentos.png",
+    "sha256": "fc0130d928171d766baa5175ad0fca386fcef04d19f584f5464a1296df200820"
+  },
+  {
+    "id": "app-produtor-saques",
+    "group": "produtor-app",
+    "title": "Histórico de saques",
+    "caption": "Consulta de solicitações e seus estados. A interface do produtor não concede permissão para aprovar pagamentos.",
+    "kind": "phone",
+    "origin": "App Produtor · dados de teste · set/2026",
+    "image": "images/app-produtor-saques.png",
+    "sha256": "458b413eba750aebd39808375f405ddf4d2a41a625ec0d85288bd6e6581ee77b"
+  },
+  {
+    "id": "app-checkin-leitura",
+    "group": "operacao",
+    "title": "Pronto para ler",
+    "caption": "Contexto de evento e dia, leitura por câmera e alternativa de código manual.",
+    "kind": "phone",
+    "origin": "App Check-in · dados de teste · set/2026",
+    "image": "images/app-checkin-leitura.png",
+    "sha256": "ac4cbf7477ded19a827cbde48811fa620feffc126794235db5d24996e6f80689"
+  },
+  {
+    "id": "app-checkin-confirmado",
+    "group": "operacao",
+    "title": "Entrada confirmada",
+    "caption": "Retorno visual explícito depois da confirmação de um ingresso válido.",
+    "kind": "phone",
+    "origin": "App Check-in · dados de teste · set/2026",
+    "image": "images/app-checkin-confirmado.png",
+    "sha256": "65e77da13b382c89f4c1182445d3e88d7f02b02b684ed5046fdc7d8b8847253c"
+  },
+  {
+    "id": "app-checkin-pendente",
+    "group": "operacao",
+    "title": "Confirmação pendente",
+    "caption": "Se a resposta da conexão for incerta, a tela comunica a pendência em vez de apresentar uma entrada confirmada.",
+    "kind": "phone",
+    "origin": "App Check-in · dados de teste · set/2026",
+    "image": "images/app-checkin-pendente.png",
+    "sha256": "5717a482c7198857b61d6df61597ca219b8c5e5ca794a16b88d394ea2930d849"
+  },
+  {
+    "id": "app-checkin-operacao",
+    "group": "operacao",
+    "title": "Acompanhamento da operação",
+    "caption": "Visão das leituras e dos estados que ajudam a equipe a acompanhar o acesso ao evento.",
+    "kind": "phone",
+    "origin": "App Check-in · dados de teste · set/2026",
+    "image": "images/app-checkin-operacao.png",
+    "sha256": "862be439c028bd58e85dc696290f88dd3c09cd81be0def7542d6790d1e7e6577"
+  },
+  {
+    "id": "admin-dashboard",
+    "group": "admin",
+    "title": "Visão geral",
+    "caption": "Indicadores e áreas de acompanhamento da administração.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/admin-dashboard.jpg",
+    "sha256": "c79c5eef4cf526218559db875b51cca6da01c0a3983af9509f62474873f08133"
+  },
+  {
+    "id": "admin-eventos",
+    "group": "admin",
+    "title": "Cadastro do evento",
+    "caption": "Formulário organizado em etapas para informações, local, ingressos e publicação.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/admin-eventos.jpg",
+    "sha256": "f748dbcea77fab5b0632d8f225014ca1c6582f225ff3c29c7544904e40b4b1b6"
+  },
+  {
+    "id": "admin-lista-eventos",
+    "group": "admin",
+    "title": "Gestão de eventos",
+    "caption": "Consulta e manutenção dos eventos cadastrados na plataforma.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/admin-lista-eventos.jpg",
+    "sha256": "b36ffb7617ddf58651fddfd3815f3ed12b879309cdddbe9ee66537098e67b54e"
+  },
+  {
+    "id": "admin-produtores",
+    "group": "admin",
+    "title": "Produtores",
+    "caption": "Gestão dos produtores vinculados à operação.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/admin-produtores.jpg",
+    "sha256": "71cae091765f712bac038a746baef8aae79b2def9efc58983675d2a7a800ee51"
+  },
+  {
+    "id": "admin-portaria",
+    "group": "admin",
+    "title": "Equipe de portaria",
+    "caption": "Organização do acesso das pessoas responsáveis pela entrada.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/admin-portaria.jpg",
+    "sha256": "1704c55d1a6222383437105c8b5308d972e4e5be70cae33efb6edafec9c4368d"
+  },
+  {
+    "id": "admin-relatorios",
+    "group": "admin",
+    "title": "Relatórios",
+    "caption": "Consulta e exportação de informações operacionais.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/admin-relatorios.jpg",
+    "sha256": "59c55d3bfd0fc73239d38a67f69d7f17737875e54304baf3c7a700aa57f46972"
+  },
+  {
+    "id": "admin-viral-points",
+    "group": "admin",
+    "title": "Viral Points",
+    "caption": "Configuração da experiência de pontos e recompensas.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/admin-viral-points.jpg",
+    "sha256": "054c1ea05f768ee392093d57b7d2b95e86a1ccb8859af8547be8f8f66e560d93"
+  },
+  {
+    "id": "admin-financeiro",
+    "group": "admin",
+    "title": "Financeiro",
+    "caption": "Área central para acompanhar a operação financeira e seus estados.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/admin-financeiro.jpg",
+    "sha256": "9768ca949a4c6ebd6a1112d5bb322087ecb189a87c8b78dd8aa6a41e25f425cf"
+  },
+  {
+    "id": "admin-financeiro-antigo",
+    "group": "admin",
+    "title": "Consultas financeiras anteriores",
+    "caption": "Área de consulta preservada no painel para o histórico do financeiro.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/admin-financeiro-antigo.jpg",
+    "sha256": "544a76f42af4c6d7f87d7c703792d80d713d9390508ca8e132c9b774a93bd8e5"
+  },
+  {
+    "id": "admin-cupons",
+    "group": "admin",
+    "title": "Cupons",
+    "caption": "Criação e gerenciamento de condições promocionais.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/admin-cupons.jpg",
+    "sha256": "8af4e7c731c2c3b628868599499d84ee55d6d75fe85b3bc05db99954fcedbe1a"
+  },
+  {
+    "id": "admin-privacidade",
+    "group": "admin",
+    "title": "Solicitações de exclusão",
+    "caption": "Área administrativa para tratar solicitações relacionadas à conta e aos dados.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/admin-privacidade.jpg",
+    "sha256": "9c291fe4204f55198da88adcc4d44fa297200710c03c8826cd9c4f0019bfe96d"
+  },
+  {
+    "id": "produtor-dashboard",
+    "group": "produtor-web",
+    "title": "Resumo do produtor",
+    "caption": "Visão inicial e seleção do evento a acompanhar.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/produtor-dashboard.jpg",
+    "sha256": "80d933cf496b8be942240f91f897860a1c551e1eb6fa51944311b817ddc8cd2c"
+  },
+  {
+    "id": "produtor-vendas",
+    "group": "produtor-web",
+    "title": "Vendas",
+    "caption": "Acompanhamento das vendas dos eventos vinculados ao produtor.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/produtor-vendas.jpg",
+    "sha256": "4b5c3d1b5da1b0c40f1d4a95b7109e9240f18d60009a80d215aa453e538e38c1"
+  },
+  {
+    "id": "produtor-compras",
+    "group": "produtor-web",
+    "title": "Compras",
+    "caption": "Filtros e consulta dos pedidos para apoiar o atendimento.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/produtor-compras.jpg",
+    "sha256": "bfc84a37801097b2a15930d99efd90bd3d1e8f780c0816430595bfdf7fc82f26"
+  },
+  {
+    "id": "produtor-impressos",
+    "group": "produtor-web",
+    "title": "Ingressos impressos",
+    "caption": "Organização dos ingressos utilizados na operação presencial.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/produtor-impressos.jpg",
+    "sha256": "f233418afd6d5f7b472f8118524f61d6c39a74d9ba2d99a4513cecb4af55aeee"
+  },
+  {
+    "id": "produtor-bordero",
+    "group": "produtor-web",
+    "title": "Borderô",
+    "caption": "Relatório de fechamento e acompanhamento do evento.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/produtor-bordero.jpg",
+    "sha256": "b98d6e8a523de3cfee80f822b6b37351cc2b323ae42d6a7ae77732c4619aca4f"
+  },
+  {
+    "id": "produtor-portarias",
+    "group": "produtor-web",
+    "title": "Portarias",
+    "caption": "Acesso às informações da equipe de entrada.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/produtor-portarias.jpg",
+    "sha256": "951218bc04af41e61005b1607719cf81cf29c974c46c79de429bf6cf99a6111d"
+  },
+  {
+    "id": "produtor-entradas",
+    "group": "produtor-web",
+    "title": "Entradas",
+    "caption": "Acompanhamento do acesso ao evento.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/produtor-entradas.jpg",
+    "sha256": "d1770601f3adadf2d233c39417656497745995086f7b49d41a4ac34dd1510e25"
+  },
+  {
+    "id": "produtor-financeiro",
+    "group": "produtor-web",
+    "title": "Financeiro do produtor",
+    "caption": "Consulta de valores, recebimentos, saques e conta conforme as permissões do produtor.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/produtor-financeiro.jpg",
+    "sha256": "e7bf545eef031896c665f1df9f866c292689fc271b62a7b3c7b7f371d9ff82b4"
+  },
+  {
+    "id": "produtor-eventos",
+    "group": "produtor-web",
+    "title": "Meus eventos",
+    "caption": "Lista dos eventos associados à conta do produtor.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/produtor-eventos.jpg",
+    "sha256": "3b2bb17a15d9653b10f609e3995341e8b29f3511886448ac2a8f424999ed8f79"
+  },
+  {
+    "id": "portaria-scanner",
+    "group": "operacao",
+    "title": "Leitura pela portaria web",
+    "caption": "Tela de leitura usada pela operação de entrada no navegador.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/portaria-scanner.jpg",
+    "sha256": "136f62c8687d453aa6dc683b6c2cc32f60eadecaa8745f66da51220be6791091"
+  },
+  {
+    "id": "portaria-venda",
+    "group": "operacao",
+    "title": "Venda presencial",
+    "caption": "Interface de apoio à venda de ingressos na portaria.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/portaria-venda.jpg",
+    "sha256": "a3e622fbc3c38131377b5d35f4eb6167db32e165965c230be2681d2fe94ccb66"
+  },
+  {
+    "id": "checkin-web-scanner",
+    "group": "operacao",
+    "title": "Check-in no navegador",
+    "caption": "Canal web dedicado à conferência e validação de ingressos.",
+    "kind": "web",
+    "origin": "Template local · sem dados de operação · set/2026",
+    "image": "images/checkin-web-scanner.jpg",
+    "sha256": "4fce3d6e7f52137c8b95c75e4394f33f3e69b82cf4335ee19feeaf50dd07838f"
+  },
+  {
+    "id": "site-publico",
+    "group": "site",
+    "title": "Site público",
+    "caption": "Apresentação da plataforma e dos eventos, com acesso aos canais de compra. Registro visual preservado no portfólio.",
+    "kind": "web",
+    "origin": "Site público · captura de referência",
+    "image": "images/viraltickets.com.br.png",
+    "sha256": "69ff2dbab20f462e601ce8033fe07eaf6ae0573a6bf1ba88e3a63588b43b6c1a"
+  }
+]

@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.env.*
+*.log
+*.sql
+*.sql.gz
+*.zip
+*.pem
+*.p12
+*.p8
+*.jks
+*.keystore
+node_modules/
+vendor/
