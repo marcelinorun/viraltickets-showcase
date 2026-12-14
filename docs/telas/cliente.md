@@ -1,12 +1,29 @@
-# Cliente
+# Viral Tickets no celular
 
-[Voltar à galeria](../telas.md) · [Apresentação](../../README.md)
+[← Galeria](../telas.md) · [Viral Tickets](../../README.md)
 
-Descoberta, compra e acesso aos ingressos. A navegação reúne conta, eventos, carteira e recursos sociais.
+O participante começa na página do evento. Depois da compra, o ingresso precisa estar fácil de achar, mesmo com a fila andando.
 
-As capturas documentam versões e estados de interface. Apps de demonstração/teste e templates web sem dados de operação estão identificados individualmente. Valores e indicadores de teste não são resultados comerciais.
+<p align="center">
+  <a href="../dezembro/cliente-1.png"><img src="../dezembro/cliente-1.png" alt="Detalhes do evento" width="45%"></a>
+  <a href="../dezembro/cliente-2.png"><img src="../dezembro/cliente-2.png" alt="Organização" width="45%"></a>
+</p>
 
-[Início e descoberta](#cliente-inicio) | [Acesso à conta](#cliente-login) | [Compra dentro do app](#cliente-checkout) | [Ingresso com QR Code](#cliente-qr) | [Carteira de ingressos](#cliente-carteira) | [Meet do evento](#cliente-meet) | [Conversa no Meet](#cliente-chat) | [Pesquisa e mapa](#cliente-explorar) | [Página do evento](#cliente-evento) | [Ranking Viral](#cliente-ranking)
+## Da carteira ao QR
+
+<p align="center">
+  <a href="../dezembro/cliente-3.png"><img src="../dezembro/cliente-3.png" alt="Carteira" width="45%"></a>
+  <a href="../dezembro/cliente-4.png"><img src="../dezembro/cliente-4.png" alt="Ingresso de demonstração" width="45%"></a>
+</p>
+
+[Ver a experiência do Viral Meet](../dezembro/cliente-5.png) · [Ver o outro lado da leitura](operacao.md)
+
+**Origem · 01/11/2026.** Artes de demonstração preparadas para a App Store. O ingresso é fictício. Estas peças não comprovam a versão distribuída hoje.
+
+---
+
+<details>
+<summary>Arquivo histórico · capturas anteriores à versão apresentada acima</summary>
 
 <a id="cliente-inicio"></a>
 
@@ -127,3 +144,5 @@ Informações, local e entrada no fluxo de escolha dos ingressos.
 <a href="../images/cliente-ranking.jpg"><img src="../images/cliente-ranking.jpg" width="320" alt="Cliente — Ranking Viral. Android · registro da interface · ago/2026"></a>
 
 [Abrir imagem em tamanho original](../images/cliente-ranking.jpg)
+
+</details>

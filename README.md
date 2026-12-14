@@ -1,58 +1,45 @@
-<img src="assets/cover.svg" width="100%" alt="Viral Tickets · Do ingresso à entrada. Estudo de caso de Marcelino Gustavo.">
+<img src="assets/cover.svg" width="100%" alt="Viral Tickets · Do ingresso à entrada">
 
 # Viral Tickets
 
-Quem chega à portaria precisa encontrar o ingresso rapidamente. Quem está na entrada precisa saber se já pode liberar a passagem. E o produtor precisa acompanhar o evento sem perder de vista a operação.
+**A portaria abriu. Qual maquininha está com cada equipe?** Essa é uma das perguntas que guiaram o desenvolvimento do Viral Admin 2.0. O painel reúne a última localização registrada, a bateria e o vínculo de cada terminal.
 
-Desenvolvi as interfaces web, os aplicativos, a API e as integrações da plataforma, além de trabalhar no banco de dados e na infraestrutura. Este repositório reúne capturas e documentação. O código do produto é privado.
+[Explorar as 37 imagens](docs/telas.md) · [Estudo de caso](docs/estudo-de-caso.md) · [Arquitetura](docs/arquitetura.md) · [Site](https://viraltickets.com.br/)
 
-[Estudo de caso](docs/estudo-de-caso.md) · [Arquitetura](docs/arquitetura.md) · [Aplicativos](docs/aplicativos.md) · [Galeria completa](docs/telas.md)
+[![Mapa de maquininhas](docs/dezembro/mapa.jpg)](docs/dezembro/mapa.jpg)
 
-## O site em dezembro de 2026
+Os seis terminais desta demonstração são fictícios. Cinco aparecem no mapa. O sexto ainda não informou a posição. [Selecionar um terminal e explorar os filtros →](docs/telas/admin.md#onde-estão-as-maquininhas)
 
-A página de descoberta apresenta o programa de indicação antes da seleção por categorias. [Ver a abertura no computador](assets/site-desktop.jpg) · [Ver em largura de celular](assets/site-celular.jpg) · [Abrir o site](https://viraltickets.com.br/)
+Mapa © [colaboradores do OpenStreetMap](https://www.openstreetmap.org/copyright).
 
-[![Destaque do programa de indicação e acesso aos eventos](assets/site-secao.jpg)](assets/site-secao.jpg)
+## Viral Admin 2.0
 
-*Site público em 14/12/2026. O navegador restringiu mídia e recursos externos. A tela documenta a comunicação da campanha, sem demonstrar vendas ou pagamentos.*
+A administração enxerga os próximos eventos e acompanha vendas e entradas. A equipe pode abrir um evento específico ou seguir para portarias, equipamentos e relatórios.
 
-## Um ingresso, três momentos
+[![Visão geral no tema claro](docs/dezembro/admin-demo-geral.jpg)](docs/dezembro/admin-demo-geral.jpg)
+
+[Ver o tema escuro e o painel no celular](docs/telas/admin.md)
+
+## Produtor Viral 2.0
+
+Quem organiza o evento precisa saber quanto vendeu, o que já recebeu e o que ainda aguarda liberação. A área do produtor reúne esse resumo, as compras, os ingressos impressos, o borderô e as entradas.
+
+[![Meus eventos](docs/dezembro/produtor-demo-eventos.jpg)](docs/dezembro/produtor-demo-eventos.jpg)
+
+[Ver o resumo financeiro](docs/telas/produtor-web.md) · [Abrir a prévia do app do produtor](docs/telas/produtor-app.md)
+
+## Do celular do cliente à leitura na porta
 
 <p align="center">
-  <a href="docs/telas/cliente.md#cliente-carteira"><img src="docs/images/cliente-carteira.png" width="30%" alt="Carteira no aplicativo do cliente, em demonstração"></a>
-  <a href="docs/telas/operacao.md#app-checkin-leitura"><img src="docs/images/app-checkin-leitura.png" width="30%" alt="Equipe de entrada prepara a leitura em um evento de teste"></a>
-  <a href="docs/telas/operacao.md#app-checkin-confirmado"><img src="docs/images/app-checkin-confirmado.png" width="30%" alt="Aplicativo de check-in indica a confirmação da entrada no teste"></a>
+  <a href="docs/dezembro/cliente-3.png"><img src="docs/dezembro/cliente-3.png" alt="Carteira" width="31%"></a>
+  <a href="docs/dezembro/checkin-1.png"><img src="docs/dezembro/checkin-1.png" alt="Leitura do ingresso" width="31%"></a>
+  <a href="docs/dezembro/checkin-2.png"><img src="docs/dezembro/checkin-2.png" alt="Validação do ingresso" width="31%"></a>
 </p>
 
-1. **Apresentar.** Na carteira, o participante localiza o ingresso e consulta os detalhes da compra.
-2. **Ler.** A equipe confere o evento e o dia da operação antes de usar a câmera ou informar o código.
-3. **Confirmar.** O aplicativo exibe o resultado recebido. Se a confirmação ainda não chegou, existe um [estado pendente](docs/telas/operacao.md#app-checkin-pendente).
+O cliente abre a carteira. A equipe lê o QR e aguarda a confirmação. [Conhecer a experiência do cliente](docs/telas/cliente.md) · [Ver o check-in](docs/telas/operacao.md) · [Explorar o site](docs/telas/site.md)
 
-Essa distinção importa na fila. Ter o ingresso disponível no celular permite apresentá-lo. A autorização da entrada depende da confirmação do servidor.
+## Meu trabalho
 
-## O que o produtor acompanha
+Desenvolvi as interfaces web, aplicativos, API e integrações, além de trabalhar no banco de dados e na infraestrutura. [Conheça meus outros projetos](https://github.com/marcelinorun).
 
-<a href="docs/telas/produtor-web.md"><img src="docs/images/produtor-dashboard.jpg" width="100%" alt="Painel do produtor em ambiente local de demonstração"></a>
-
-O painel reúne vendas, portarias, entradas e financeiro no contexto de um evento. [Veja as telas do produtor](docs/telas/produtor-web.md) ou [acompanhe a operação pelo aplicativo](docs/telas/produtor-app.md).
-
-**Sobre os aplicativos e o painel.** Os registros da galeria são de agosto e setembro de 2026. Mostram demonstrações, testes e modelos sem dados operacionais, identificados nas páginas da galeria. Os valores simulados não representam resultados comerciais.
-
-## Como as interfaces se conectam
-
-Os aplicativos Cliente, Produtor e Check-in usam Flutter e Dart. O site e os painéis web usam PHP, JavaScript, HTML e CSS. A API em PHP conecta as interfaces ao MariaDB e às integrações de pagamento, autenticação e comunicação.
-
-## Galeria original de 43 telas
-
-| Galeria | Capturas |
-| --- | ---: |
-| [Cliente](docs/telas/cliente.md) | 10 |
-| [App Produtor](docs/telas/produtor-app.md) | 5 |
-| [Administração web](docs/telas/admin.md) | 11 |
-| [Painel do Produtor](docs/telas/produtor-web.md) | 9 |
-| [Check-in e Portaria](docs/telas/operacao.md) | 7 |
-| [Site público](docs/telas/site.md) | 1 |
-
-As três capturas da página pública de dezembro ficam separadas desta galeria.
-
-[Conheça meu trabalho](https://marcelino.run) · [Fale comigo](mailto:marcelino.rundev@gmail.com) · [Uso das imagens](NOTICE.md)
+**Sobre as imagens.** Conferi os painéis em produção em 14/12/2026. As telas internas acima foram renderizadas localmente com dados fictícios. As peças dos aplicativos são de novembro. Os [registros de cada área](docs/telas.md) distinguem o site publicado, as demonstrações e o material histórico.

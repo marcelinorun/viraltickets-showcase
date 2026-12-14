@@ -1,0 +1,298 @@
+[
+  {
+    "area": "site",
+    "legenda": "Destaques da semana no computador",
+    "origem": "Página pública • https://viraltickets.com.br/",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/destaque-pc.jpg",
+    "sha256": "d6ddbd9b1fe7fb890e8adb54d5db2f2fac88aef45bfccb1cb15413726fe33735"
+  },
+  {
+    "area": "site",
+    "legenda": "Destaques da semana no celular",
+    "origem": "Página pública • https://viraltickets.com.br/",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/destaque-mobile.jpg",
+    "sha256": "f266f3e1db966f86cdc74a60f8442bbb7b1bfd5ee2ab46a31c5a7dad26f74572"
+  },
+  {
+    "area": "site",
+    "legenda": "Abrir o aplicativo no computador",
+    "origem": "Página pública • https://app.viraltickets.com.br/",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/app-pc.jpg",
+    "sha256": "8d7fd9bc4702c30c77d0a75414877f8a565b6188ef9a7d6c42fd6e034def639f"
+  },
+  {
+    "area": "site",
+    "legenda": "Abrir o aplicativo no celular",
+    "origem": "Página pública • https://app.viraltickets.com.br/",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/app-mobile.jpg",
+    "sha256": "c438a24612644ca316db0c56ada3b1145e4ffd9b832e2356b9e7a8a494398abc"
+  },
+  {
+    "area": "admin",
+    "legenda": "Acesso administrativo no computador",
+    "origem": "Página pública • https://admin.viraltickets.com.br/",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/admin-pc.jpg",
+    "sha256": "7ac343f5b227bc1beacb0e09509c8a509c93393438661fb67f73b864677753f0"
+  },
+  {
+    "area": "admin",
+    "legenda": "Acesso administrativo no celular",
+    "origem": "Página pública • https://admin.viraltickets.com.br/",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/admin-mobile.jpg",
+    "sha256": "aa2596088d20c4b54087e479247c9fa1052550c19d11643c80afb556fae07b77"
+  },
+  {
+    "area": "produtor-web",
+    "legenda": "Página para produtores no computador",
+    "origem": "Página pública • https://produtor.viraltickets.com.br/",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/produtor-pc.jpg",
+    "sha256": "732d85d25022cc41d02d199ff9f15db1c7a4288b77cf9330c725ee5a4970dad2"
+  },
+  {
+    "area": "produtor-web",
+    "legenda": "Página para produtores no celular",
+    "origem": "Página pública • https://produtor.viraltickets.com.br/",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/produtor-mobile.jpg",
+    "sha256": "79cdf31bcca254c5f8ea2d8e274c257ac4ccee6e11cabfd559780cf3fca11a80"
+  },
+  {
+    "area": "operacao",
+    "legenda": "Acesso ao check-in no computador",
+    "origem": "Página pública • https://checkin.viraltickets.com.br/",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/checkin-pc.jpg",
+    "sha256": "491022d85124e23833fa9fe61acd517512dda1acdbeef439ef4a905bbfc0ce14"
+  },
+  {
+    "area": "operacao",
+    "legenda": "Acesso ao check-in no celular",
+    "origem": "Página pública • https://checkin.viraltickets.com.br/",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/checkin-mobile.jpg",
+    "sha256": "4d1e05df966d7c044f9b5962ef44d9df94da4e7e05e89b86a92a2d3d91029504"
+  },
+  {
+    "area": "operacao",
+    "legenda": "Acesso da portaria no computador",
+    "origem": "Página pública • https://portaria.viraltickets.com.br/",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/portaria-pc.jpg",
+    "sha256": "caa8e0b1c20db833a92167bf3557e854c11e330c52c081db37a1f3270bd2b473"
+  },
+  {
+    "area": "operacao",
+    "legenda": "Acesso da portaria no celular",
+    "origem": "Página pública • https://portaria.viraltickets.com.br/",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/portaria-mobile.jpg",
+    "sha256": "2fb75cdfeec33ccfdc70c0284e7f1472a1a9f463f3eb5570a31d358c78e876ff"
+  },
+  {
+    "area": "admin",
+    "legenda": "Visão geral no tema claro",
+    "origem": "Interface web 2.0 • demonstração local com dados fictícios",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/admin-demo-geral.jpg",
+    "sha256": "15778baaf54a4322bbc52c6f6380d929b2db1fda5c52f80db908765223d6b32e"
+  },
+  {
+    "area": "admin",
+    "legenda": "Visão geral no tema escuro",
+    "origem": "Interface web 2.0 • demonstração local com dados fictícios",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/admin-demo-escuro.jpg",
+    "sha256": "46c11b6d7104505af035402b1a2dba2a97056001213303de21e511c421cb97b3"
+  },
+  {
+    "area": "admin",
+    "legenda": "Calendário de eventos",
+    "origem": "Interface web 2.0 • demonstração local com dados fictícios",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/admin-demo-eventos.jpg",
+    "sha256": "1a5b5e03d41b9145358b966038bb4704481c929d2d144724b24fb978c398d996"
+  },
+  {
+    "area": "admin",
+    "legenda": "Resumo no celular",
+    "origem": "Interface web 2.0 • demonstração local com dados fictícios",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/admin-demo-celular.jpg",
+    "sha256": "94a37f9a79e9bd60de3671190255759183f4cb08dbd5b61293634a45af9597e8"
+  },
+  {
+    "area": "admin",
+    "legenda": "Mapa de maquininhas",
+    "origem": "Interface web 2.0 • demonstração local com dados fictícios",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/mapa.jpg",
+    "sha256": "641b9652545df238accb4858f13c2d5c436895985bf153685d2278f2b208b1d1"
+  },
+  {
+    "area": "admin",
+    "legenda": "Consulta de um terminal",
+    "origem": "Interface web 2.0 • demonstração local com dados fictícios",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/terminal.jpg",
+    "sha256": "fa5314fe5a5628b2ac182a0770cbe7f165faebd9243bff7f8cd6834d7b09c84b"
+  },
+  {
+    "area": "admin",
+    "legenda": "Filtro de equipamentos sem localização",
+    "origem": "Interface web 2.0 • demonstração local com dados fictícios",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/sem-local.jpg",
+    "sha256": "53cb4e4c69267c8ecb3008a52d65f77202a20fa0380ebe0a1c3377851f206aa2"
+  },
+  {
+    "area": "produtor-web",
+    "legenda": "Resumo do produtor",
+    "origem": "Interface web 2.0 • demonstração local com dados fictícios",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/produtor-demo-geral.jpg",
+    "sha256": "74000dab0c54938c0dea5c3dccabe161825c0bf5c03e906f001dd0905dbe7e5b"
+  },
+  {
+    "area": "produtor-web",
+    "legenda": "Meus eventos",
+    "origem": "Interface web 2.0 • demonstração local com dados fictícios",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/produtor-demo-eventos.jpg",
+    "sha256": "665ea4536518adec42cd6dca228a43542a575a242f1db99cd6bf8fef3935f86d"
+  },
+  {
+    "area": "produtor-web",
+    "legenda": "Repasses no celular",
+    "origem": "Interface web 2.0 • demonstração local com dados fictícios",
+    "data": "14/12/2026",
+    "arquivo": "dezembro/produtor-demo-celular.jpg",
+    "sha256": "e7541d3e5b60c3619ecc07836799492065b9fad214ae0a2e1d8dc0d016f2932c"
+  },
+  {
+    "area": "cliente",
+    "legenda": "Detalhes do evento",
+    "origem": "Material de demonstração preparado para a App Store",
+    "data": "01/11/2026",
+    "arquivo": "dezembro/cliente-1.png",
+    "sha256": "d68621222a18bca2511c8de94d6211545c723bebf9bbeab0749112f8a53a77af"
+  },
+  {
+    "area": "cliente",
+    "legenda": "Organização",
+    "origem": "Material de demonstração preparado para a App Store",
+    "data": "01/11/2026",
+    "arquivo": "dezembro/cliente-2.png",
+    "sha256": "c821d27fec583a9850e73966dff06a56df6feea1a535bf31b635431e08947e8d"
+  },
+  {
+    "area": "cliente",
+    "legenda": "Carteira",
+    "origem": "Material de demonstração preparado para a App Store",
+    "data": "01/11/2026",
+    "arquivo": "dezembro/cliente-3.png",
+    "sha256": "ec0c40fe63b29409c69d662c81c9d96315e664e4d1c4862b656fd71ecc0875a9"
+  },
+  {
+    "area": "cliente",
+    "legenda": "Ingresso de demonstração",
+    "origem": "Material de demonstração preparado para a App Store",
+    "data": "01/11/2026",
+    "arquivo": "dezembro/cliente-4.png",
+    "sha256": "e5a9d4eaf5d7a6e6f5e98487e773bb18eb27c169df59986b838fb1c9fd149acf"
+  },
+  {
+    "area": "cliente",
+    "legenda": "Viral Meet",
+    "origem": "Material de demonstração preparado para a App Store",
+    "data": "01/11/2026",
+    "arquivo": "dezembro/cliente-5.png",
+    "sha256": "570413e76d174963e71d33561a0b4041a1b8a05a795e2d4462207bcaf06e07ed"
+  },
+  {
+    "area": "produtor-app",
+    "legenda": "Escolha do evento",
+    "origem": "Material de demonstração preparado para a App Store",
+    "data": "01/11/2026",
+    "arquivo": "dezembro/produtor-1.png",
+    "sha256": "4c104491a38d118f9ea8e0b3d7206ac2aa683c37a06a10bafc816574dd767151"
+  },
+  {
+    "area": "produtor-app",
+    "legenda": "Vendas",
+    "origem": "Material de demonstração preparado para a App Store",
+    "data": "01/11/2026",
+    "arquivo": "dezembro/produtor-2.png",
+    "sha256": "5a9623378f8abb85d0ceb4d2602baa66782cfe272f4b1a4502fb159e207ba5e3"
+  },
+  {
+    "area": "produtor-app",
+    "legenda": "Compras",
+    "origem": "Material de demonstração preparado para a App Store",
+    "data": "01/11/2026",
+    "arquivo": "dezembro/produtor-3.png",
+    "sha256": "e9cafcc108b5b4c8d3f1eb34b13294596d131e7645ca373bb38be79657c5aa9d"
+  },
+  {
+    "area": "produtor-app",
+    "legenda": "Financeiro",
+    "origem": "Material de demonstração preparado para a App Store",
+    "data": "01/11/2026",
+    "arquivo": "dezembro/produtor-4.png",
+    "sha256": "83217ff10ace47199b150c4e35195f1282dd240ebbe4646e7d06eb529ce27741"
+  },
+  {
+    "area": "operacao",
+    "legenda": "Leitura do ingresso",
+    "origem": "Material de demonstração preparado para a App Store",
+    "data": "01/11/2026",
+    "arquivo": "dezembro/checkin-1.png",
+    "sha256": "9638469541e6b790a993334dde2f766b61422c3327410cf31b210c593de57d12"
+  },
+  {
+    "area": "operacao",
+    "legenda": "Validação do ingresso",
+    "origem": "Material de demonstração preparado para a App Store",
+    "data": "01/11/2026",
+    "arquivo": "dezembro/checkin-2.png",
+    "sha256": "294d1fd6c03080e3b37d02b601d4bf0cae096c99ecf525fda2309eeb99e41359"
+  },
+  {
+    "area": "operacao",
+    "legenda": "Código manual",
+    "origem": "Material de demonstração preparado para a App Store",
+    "data": "01/11/2026",
+    "arquivo": "dezembro/checkin-3.png",
+    "sha256": "3aa835defbd36f01e98ae56482625549f7127f438c6238124c057deaeedc1c36"
+  },
+  {
+    "area": "operacao",
+    "legenda": "Acompanhamento das entradas",
+    "origem": "Material de demonstração preparado para a App Store",
+    "data": "01/11/2026",
+    "arquivo": "dezembro/checkin-4.png",
+    "sha256": "4ebdd893ceacc1bfa5b612019d02e91cb95a4232ee7d68e153d286e1ba919485"
+  },
+  {
+    "area": "produtor-app",
+    "legenda": "Resumo no Android",
+    "origem": "Prévia nativa de demonstração para Android",
+    "data": "13/11/2026",
+    "arquivo": "dezembro/android-resumo.png",
+    "sha256": "162cfe216cd90f2ab87e7db29c6b588648b80c33e8efc4d1d0ce3fc383ad1c61"
+  },
+  {
+    "area": "produtor-app",
+    "legenda": "Financeiro no Android",
+    "origem": "Prévia nativa de demonstração para Android",
+    "data": "13/11/2026",
+    "arquivo": "dezembro/android-financeiro.png",
+    "sha256": "d424e1c7e1c5bfeb9b9c1a58098225ee6a9cafeebb8110420dbbbd2d48c22e1d"
+  }
+]

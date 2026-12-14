@@ -1,14 +1,52 @@
-# Check-in e Portaria
+# Check-in e portaria
 
-[Voltar à galeria](../telas.md) · [Apresentação](../../README.md)
-
-Interfaces voltadas à entrada do público, com contexto de evento e retorno explícito da validação.
-
-As capturas documentam versões e estados de interface. Apps de demonstração/teste e templates web sem dados de operação estão identificados individualmente. Valores e indicadores de teste não são resultados comerciais.
-
-[Pronto para ler](#app-checkin-leitura) | [Entrada confirmada](#app-checkin-confirmado) | [Confirmação pendente](#app-checkin-pendente) | [Acompanhamento da operação](#app-checkin-operacao) | [Leitura pela portaria web](#portaria-scanner) | [Venda presencial](#portaria-venda) | [Check-in no navegador](#checkin-web-scanner)
+[← Galeria](../telas.md) · [Viral Tickets](../../README.md)
 
 <a id="app-checkin-leitura"></a>
+
+## O ingresso chegou à porta
+
+O operador escolhe o evento e prepara a leitura. Se a câmera não conseguir ler o QR, há uma alternativa por código.
+
+<p align="center">
+  <a href="../dezembro/checkin-1.png"><img src="../dezembro/checkin-1.png" alt="Leitura do ingresso" width="45%"></a>
+  <a href="../dezembro/checkin-3.png"><img src="../dezembro/checkin-3.png" alt="Código manual" width="45%"></a>
+</p>
+
+<a id="app-checkin-confirmado"></a>
+
+## O que a equipe precisa ver
+
+A validação individual indica o resultado. A visão da operação ajuda a acompanhar as entradas em conjunto.
+
+<p align="center">
+  <a href="../dezembro/checkin-2.png"><img src="../dezembro/checkin-2.png" alt="Validação do ingresso" width="45%"></a>
+  <a href="../dezembro/checkin-4.png"><img src="../dezembro/checkin-4.png" alt="Acompanhamento das entradas" width="45%"></a>
+</p>
+
+<a id="app-checkin-pendente"></a>
+
+### E se a confirmação ainda não chegou?
+
+O estado pendente separa a leitura do código da resposta da validação. [Ver o registro histórico desse estado, de setembro](../images/app-checkin-pendente.png).
+
+## Entradas pelo navegador
+
+<p align="center">
+  <a href="../dezembro/checkin-mobile.jpg"><img src="../dezembro/checkin-mobile.jpg" alt="Acesso ao check-in no celular" width="45%"></a>
+  <a href="../dezembro/portaria-mobile.jpg"><img src="../dezembro/portaria-mobile.jpg" alt="Acesso da portaria no celular" width="45%"></a>
+</p>
+
+[Check-in no computador](../dezembro/checkin-pc.jpg) · [Portaria no computador](../dezembro/portaria-pc.jpg) · [Mapa de maquininhas](admin.md#onde-estão-as-maquininhas)
+
+As entradas web foram capturadas em 14/12/2026. As telas do aplicativo são artes de demonstração de 01/11/2026. Nenhuma leitura de ingresso real foi realizada.
+
+---
+
+<details>
+<summary>Arquivo histórico · capturas anteriores à versão apresentada acima</summary>
+
+<a id="arquivo-leitura"></a>
 
 ## Pronto para ler
 
@@ -20,7 +58,7 @@ Contexto de evento e dia, leitura por câmera e alternativa de código manual.
 
 [Abrir imagem em tamanho original](../images/app-checkin-leitura.png)
 
-<a id="app-checkin-confirmado"></a>
+<a id="arquivo-confirmado"></a>
 
 ## Entrada confirmada
 
@@ -32,7 +70,7 @@ Retorno visual explícito depois da confirmação de um ingresso válido.
 
 [Abrir imagem em tamanho original](../images/app-checkin-confirmado.png)
 
-<a id="app-checkin-pendente"></a>
+<a id="arquivo-pendente"></a>
 
 ## Confirmação pendente
 
@@ -91,3 +129,5 @@ Canal web dedicado à conferência e validação de ingressos.
 <a href="../images/checkin-web-scanner.jpg"><img src="../images/checkin-web-scanner.jpg" width="100%" alt="Check-in e Portaria — Check-in no navegador. Template local · sem dados de operação · set/2026"></a>
 
 [Abrir imagem em tamanho original](../images/checkin-web-scanner.jpg)
+
+</details>

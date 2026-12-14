@@ -20,7 +20,7 @@ As telas de início e exploração ajudam a localizar eventos. A página do even
 
 Meet, conversa e ranking complementam a experiência do participante. Na galeria, contas, nomes e mensagens usados em testes estão identificados como demonstração.
 
-[Ver as 10 capturas do Cliente](telas/cliente.md).
+[Ver as telas do Cliente](telas/cliente.md).
 
 ### Produtor: contexto do evento e acompanhamento
 
@@ -30,7 +30,9 @@ As áreas financeiras distinguem recebimentos, disponibilidade e solicitações.
 
 [Painel web](telas/produtor-web.md) · [App Produtor](telas/produtor-app.md).
 
-### Administração: gestão central
+### Administração e mapa de maquininhas
+
+No Admin 2.0, o mapa associa a última posição informada ao terminal e à conta de portaria. O filtro de equipamentos sem localização preserva a visibilidade dos registros que ainda não têm coordenadas. [Ver a demonstração](telas/admin.md#onde-estão-as-maquininhas).
 
 O Admin web reúne cadastro e gestão dos eventos, produtores, equipes, relatórios, campanhas, cupons, financeiro e solicitações de exclusão de conta. As capturas mostram templates locais sem registros de operação.
 

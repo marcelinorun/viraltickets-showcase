@@ -1,12 +1,32 @@
-# Painel do Produtor
+# Produtor Viral 2.0
 
-[Voltar à galeria](../telas.md) · [Apresentação](../../README.md)
+[← Galeria](../telas.md) · [Viral Tickets](../../README.md)
 
-Operação no navegador, organizada por evento: vendas, compras, impressos, borderô, entradas e financeiro.
+**Quanto já recebi e quanto ainda falta?** O resumo separa o que foi repassado, o que ainda precisa ser recebido e o valor que pode ser solicitado hoje.
 
-As capturas documentam versões e estados de interface. Apps de demonstração/teste e templates web sem dados de operação estão identificados individualmente. Valores e indicadores de teste não são resultados comerciais.
+[![Resumo do produtor](../dezembro/produtor-demo-geral.jpg)](../dezembro/produtor-demo-geral.jpg)
 
-[Resumo do produtor](#produtor-dashboard) | [Vendas](#produtor-vendas) | [Compras](#produtor-compras) | [Ingressos impressos](#produtor-impressos) | [Borderô](#produtor-bordero) | [Portarias](#produtor-portarias) | [Entradas](#produtor-entradas) | [Financeiro do produtor](#produtor-financeiro) | [Meus eventos](#produtor-eventos)
+## Meus eventos
+
+O produtor pode alternar entre eventos ativos, próximos, encerrados, pendentes e cancelados. Cada cartão mantém o evento e os respectivos números juntos.
+
+[![Meus eventos](../dezembro/produtor-demo-eventos.jpg)](../dezembro/produtor-demo-eventos.jpg)
+
+No menu, as vendas e as compras por evento ficam ao lado de impressos, borderô, entradas e contas de portaria.
+
+<p align="center">
+  <a href="../dezembro/produtor-mobile.jpg"><img src="../dezembro/produtor-mobile.jpg" alt="Página para produtores no celular" width="45%"></a>
+  <a href="../dezembro/produtor-demo-celular.jpg"><img src="../dezembro/produtor-demo-celular.jpg" alt="Repasses no celular" width="45%"></a>
+</p>
+
+[Ver a página para produtores no computador](../dezembro/produtor-pc.jpg) · [Conhecer o aplicativo](produtor-app.md)
+
+**Origem · 14/12/2026.** Conferi o menu, o resumo e os filtros de eventos no painel publicado. As telas internas usam a interface 2.0 em demonstração local. Os valores e eventos são fictícios. A página de apresentação é pública.
+
+---
+
+<details>
+<summary>Arquivo histórico · capturas anteriores à versão apresentada acima</summary>
 
 <a id="produtor-dashboard"></a>
 
@@ -115,3 +135,5 @@ Lista dos eventos associados à conta do produtor.
 <a href="../images/produtor-eventos.jpg"><img src="../images/produtor-eventos.jpg" width="100%" alt="Painel do Produtor — Meus eventos. Template local · sem dados de operação · set/2026"></a>
 
 [Abrir imagem em tamanho original](../images/produtor-eventos.jpg)
+
+</details>

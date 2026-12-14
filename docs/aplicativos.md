@@ -22,4 +22,4 @@ Esses links correspondem ao app Cliente. A disponibilidade e a versão são apre
 - [Produtor: resumo, compras, recebimentos e saques](telas/produtor-app.md).
 - [Check-in: leitura, entrada confirmada e pendência](telas/operacao.md).
 
-As capturas são registros de demonstração e testes de agosto/setembro de 2026 e podem diferir das versões distribuídas nas lojas.
+As artes e prévias dos apps são de novembro de 2026. Os registros anteriores estão na seção histórica de cada página. As versões instaladas podem diferir.

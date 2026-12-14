@@ -1,12 +1,50 @@
-# Administração web
+# Viral Admin 2.0
 
-[Voltar à galeria](../telas.md) · [Apresentação](../../README.md)
+[← Galeria](../telas.md) · [Viral Tickets](../../README.md)
 
-Visão central da plataforma, com cadastro e gestão de eventos, produtores, equipe, relatórios e atendimento.
+A primeira pergunta do dia é simples. **O que está acontecendo agora e o que precisa da minha atenção?** O resumo aproxima a agenda, os ingressos e os próximos eventos.
 
-As capturas documentam versões e estados de interface. Apps de demonstração/teste e templates web sem dados de operação estão identificados individualmente. Valores e indicadores de teste não são resultados comerciais.
+[![Visão geral no tema escuro](../dezembro/admin-demo-escuro.jpg)](../dezembro/admin-demo-escuro.jpg)
 
-[Visão geral](#admin-dashboard) | [Cadastro do evento](#admin-eventos) | [Gestão de eventos](#admin-lista-eventos) | [Produtores](#admin-produtores) | [Equipe de portaria](#admin-portaria) | [Relatórios](#admin-relatorios) | [Viral Points](#admin-viral-points) | [Financeiro](#admin-financeiro) | [Consultas financeiras anteriores](#admin-financeiro-antigo) | [Cupons](#admin-cupons) | [Solicitações de exclusão](#admin-privacidade)
+[Ver a versão clara](../dezembro/admin-demo-geral.jpg) · [Ver no celular](../dezembro/admin-demo-celular.jpg) · [Abrir a lista de eventos](../dezembro/admin-demo-eventos.jpg)
+
+## Onde estão as maquininhas?
+
+O painel cruza a lista de equipamentos com a última posição registrada. Na demonstração, há seis terminais. Cinco têm posição. O sexto continua na lista, sem um ponto inventado no mapa.
+
+[![Mapa de maquininhas](../dezembro/mapa.jpg)](../dezembro/mapa.jpg)
+
+### Do marcador ao equipamento
+
+Ao selecionar uma maquininha na lista, o painel destaca sua posição e mostra o modelo, a conta vinculada, a bateria e a hora do registro. O horário importa porque a última posição recebida pode ser antiga.
+
+[![Consulta de um terminal](../dezembro/terminal.jpg)](../dezembro/terminal.jpg)
+
+### E quando a localização não chegou?
+
+Os filtros separam equipamentos em uso, em estoque, inativos e sem localização. Na última opção, a lista isola o terminal que ainda não informou uma posição.
+
+[![Filtro de equipamentos sem localização](../dezembro/sem-local.jpg)](../dezembro/sem-local.jpg)
+
+Mapa © [colaboradores do OpenStreetMap](https://www.openstreetmap.org/copyright). Pontos, terminais e vínculos simulados.
+
+## Agenda e acesso
+
+[![Calendário de eventos](../dezembro/admin-demo-eventos.jpg)](../dezembro/admin-demo-eventos.jpg)
+
+<p align="center">
+  <a href="../dezembro/admin-demo-celular.jpg"><img src="../dezembro/admin-demo-celular.jpg" alt="Resumo no celular" width="45%"></a>
+  <a href="../dezembro/admin-mobile.jpg"><img src="../dezembro/admin-mobile.jpg" alt="Acesso administrativo no celular" width="45%"></a>
+</p>
+
+[Abrir a entrada no computador](../dezembro/admin-pc.jpg)
+
+**Origem · 14/12/2026.** A navegação do Admin 2.0 foi conferida em produção. As telas internas foram renderizadas localmente com o código da interface e dados fictícios. A tela de entrada vem do acesso público.
+
+---
+
+<details>
+<summary>Arquivo histórico · capturas anteriores à versão apresentada acima</summary>
 
 <a id="admin-dashboard"></a>
 
@@ -139,3 +177,5 @@ Criação e gerenciamento de condições promocionais.
 <a href="../images/admin-privacidade.jpg"><img src="../images/admin-privacidade.jpg" width="100%" alt="Administração web — Solicitações de exclusão. Template local · sem dados de operação · set/2026"></a>
 
 [Abrir imagem em tamanho original](../images/admin-privacidade.jpg)
+
+</details>
